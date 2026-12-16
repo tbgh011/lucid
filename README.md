@@ -26,12 +26,12 @@ This helps keep all feedback organized and easy to track.
 - Optional pre-process blur (vertical/horizontal) that steadies alignment on noisy or low-contrast targets without softening the stacked image
 - Bicubic sub-pixel warping (sharper than bilinear, no edge ringing)
 - Single **Drizzle** control — 1×, 1.5×, 2×, 3× (separate-channel Bayer Drizzle for raw CFA files; forward variable-pixel drizzle for mono/RGB)
-- Sigma-kappa outlier rejection
-- Histogram overlay (log-scale, luminance + RGB channels)
+- Quality-weighted stacking with lucky-region (per-AP) frame selection
+- Histogram overlay (log-scale luminance)
 - Multi-percentage stacking in a single run (F25, F50, F75 subfolders)
 - Expand Recording — split one continuous capture into a sequence of stacks (by number of stacks or segment length, with optional overlap), each named by its midpoint UTC capture time for derotation
 - Batch processing for multiple video files
-- Session save and restore (.json)
+- Session save and restore (.lucid)
 - Output: TIFF 16-bit, PNG, FITS
 
 ## Supported Formats
@@ -54,28 +54,28 @@ See the [Releases page](https://github.com/tbgh011/lucid/releases) to download t
 
 ### Windows
 
-Download `lucid_v301.zip`, then right-click it and choose **Extract All**.
+Download `lucid_v302.zip`, then right-click it and choose **Extract All**.
 
-> Windows extracts into a new folder named after the zip, so you may end up with `lucid_v301\lucid_v301\` — that is normal. To avoid it, delete the trailing `lucid_v301` from the destination path in the Extract dialog.
+> Windows extracts into a new folder named after the zip, so you may end up with `lucid_v302\lucid_v302\` — that is normal. To avoid it, delete the trailing `lucid_v302` from the destination path in the Extract dialog.
 
-Open the extracted `lucid_v301` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
+Open the extracted `lucid_v302` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
 
 ### Linux
 
-Download `lucid_v301.zip` to your Downloads folder, then open Terminal and run:
+Download `lucid_v302.zip` to your Downloads folder, then open Terminal and run:
 
 ```bash
 cd ~/Downloads
-unzip lucid_v301.zip
-bash ~/Downloads/lucid_v301/installer/linux/install.sh
+unzip lucid_v302.zip
+bash ~/Downloads/lucid_v302/installer/linux/install.sh
 ```
 
 ### macOS
 
-Download `lucid_v301.zip` — macOS will automatically extract it to your Downloads folder. Then open Terminal and run:
+Download `lucid_v302.zip` — macOS will automatically extract it to your Downloads folder. Then open Terminal and run:
 
 ```bash
-bash ~/Downloads/lucid_v301/installer/macos/install.sh
+bash ~/Downloads/lucid_v302/installer/macos/install.sh
 ```
 
 The installer GUI will open and guide you through the rest of the process.
