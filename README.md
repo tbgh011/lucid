@@ -31,8 +31,16 @@ This helps keep all feedback organized and easy to track.
 - Multi-percentage stacking in a single run (F25, F50, F75 subfolders)
 - Expand Recording — split one continuous capture into a sequence of stacks (by number of stacks or segment length, with optional overlap), each named by its midpoint UTC capture time for derotation
 - Batch processing for multiple video files
+- On-screen hints — small circled **i** markers on every tab open plain-language tooltips: hover over a marker or its control, click a marker, or focus it with Tab; the **Show hints** checkbox in the toolbar hides all hints and remembers your choice
 - Session save and restore (.lucid)
 - Output: TIFF 16-bit, PNG, FITS
+
+## What's New in v4.0.0
+
+- **Hint system** — 25 small circled **i** markers across Load, Analyze, Align, Stack, Batch, and the Frame Preview header open a shared tooltip. Hover over a marker or its control, click a marker, or focus it with Tab and press Enter or Space. The tooltip wraps long text and stays on screen.
+- **Show hints** — a checkbox on the right side of the toolbar hides all markers and turns off tooltips. Lucid saves the setting as `show_hints` in your preferences file and restores it on the next start.
+- **Compact tabs** — long hint paragraphs on the Analyze, Align, Stack, and Batch tabs moved into tooltips. Warnings, logs, results, and status lines stay visible.
+- **Window position clamp** — Lucid clamps a restored window position to the screen. The minimum window size remains 1280 × 720.
 
 ## Supported Formats
 
@@ -54,28 +62,28 @@ See the [Releases page](https://github.com/tbgh011/lucid/releases) to download t
 
 ### Windows
 
-Download `lucid_v302.zip`, then right-click it and choose **Extract All**.
+Download `lucid_v400.zip`, then right-click it and choose **Extract All**.
 
-> Windows extracts into a new folder named after the zip, so you may end up with `lucid_v302\lucid_v302\` — that is normal. To avoid it, delete the trailing `lucid_v302` from the destination path in the Extract dialog.
+> Windows extracts into a new folder named after the zip, so you may end up with `lucid_v400\lucid_v400\` — that is normal. To avoid it, delete the trailing `lucid_v400` from the destination path in the Extract dialog.
 
-Open the extracted `lucid_v302` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
+Open the extracted `lucid_v400` folder, go to `installer\windows\`, then right-click `install.bat` and choose **Run as administrator**.
 
 ### Linux
 
-Download `lucid_v302.zip` to your Downloads folder, then open Terminal and run:
+Download `lucid_v400.zip` to your Downloads folder, then open Terminal and run:
 
 ```bash
 cd ~/Downloads
-unzip lucid_v302.zip
-bash ~/Downloads/lucid_v302/installer/linux/install.sh
+unzip lucid_v400.zip
+bash ~/Downloads/lucid_v400/installer/linux/install.sh
 ```
 
 ### macOS
 
-Download `lucid_v302.zip` — macOS will automatically extract it to your Downloads folder. Then open Terminal and run:
+Download `lucid_v400.zip` — macOS will automatically extract it to your Downloads folder. Then open Terminal and run:
 
 ```bash
-bash ~/Downloads/lucid_v302/installer/macos/install.sh
+bash ~/Downloads/lucid_v400/installer/macos/install.sh
 ```
 
 The installer GUI will open and guide you through the rest of the process.
